@@ -10,7 +10,7 @@
 # Ground Rule
 [Team Rule](Team-Rule)
 
-[Github Rule(Github-Rule)
+[Github Rule](Github-Rule)
 
 [Commint Convention](Commit-Convention)
 
