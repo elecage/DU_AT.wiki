@@ -1,0 +1,9 @@
+# Planning
+[운영방안 수립 보고서]
+[개발 프로세스 수립 보고서]
+
+# Ground Rule
+[Team Rule]
+[Github Rule]
+[Commit Convention]
+[Coding Convention]
