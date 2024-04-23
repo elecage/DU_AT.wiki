@@ -6,11 +6,12 @@
 
 [성과목표](성과목표)
 
+[보조기기 제작 매뉴얼(보조기기-제작-매뉴얼)
 # Ground Rule
-[Team-Rule]
+[Team Rule](Team-Rule)
 
-[Github-Rule]
+[Github Rule(Github-Rule)
 
-[Commit-Convention]
+[Commint Convention](Commit-Convention)
 
-[Coding-Convention]
+[Coding Convention](Coding-Convention)
